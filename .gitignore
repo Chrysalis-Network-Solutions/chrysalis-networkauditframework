@@ -1,0 +1,14 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Local drafts and temporary files
+*.tmp
+*.bak
+~$*
+drafts-local/
+internal-notes/
